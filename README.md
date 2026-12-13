@@ -68,3 +68,4 @@ This project is an experimental computer-vision implementation using YOLO11n. It
 It is not intended to be a highly accurate or performance-optimised detection system in its current state.
 
 **Contributions, modifications and further experimentation are encouraged.**
+**PATCHED NO LONGER MOVES CURSOR DUE TO UBISOFT R6 ANITCHEAT UPDATE BLOCKING WINDOWS API MOUSE REQUESTS**
