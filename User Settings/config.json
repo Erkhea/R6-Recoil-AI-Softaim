@@ -1,0 +1,50 @@
+{
+  "keybinds": {
+    "softaim": "F3",
+    "triggerbot": "F4",
+    "recoil": "F1",
+    "rapid_fire": "F2",
+    "ui": "F5"
+  },
+  "enabled": {
+    "recoil": false,
+    "auto_detect": false,
+    "rapid_fire": false,
+    "softaim": false,
+    "triggerbot": false
+  },
+  "softaim": {
+    "fov": 180,
+    "strength": 100,
+    "aligned_size": 15,
+    "smoothing": 1,
+    "target_bone": 1,
+    "sens_multiplier": 0.3
+  },
+  "triggerbot": {
+    "delay": 1
+  },
+  "visuals": {
+    "outline_enabled": true,
+    "outline_thickness": 2,
+    "outline_color": "#00ff00",
+    "fov_circle_enabled": false,
+    "fov_circle_color": "#ffffff",
+    "target_line_enabled": true,
+    "target_line_color": "#ff0000",
+    "fov_enabled": true,
+    "fov_color": "#ff4dc4"
+  },
+  "visual_detection": {
+    "confidence_threshold": 0.5,
+    "max_lost_frames": 3,
+    "max_track_age_ms": 250,
+    "max_detection_age_ms": 60
+  },
+  "ui": {
+    "theme_color": "#e14dc4",
+    "monitor_index": 0,
+    "rainbow": false,
+    "show_fps": true
+  }
+}

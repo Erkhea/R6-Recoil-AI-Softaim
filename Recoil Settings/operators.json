@@ -1,0 +1,5418 @@
+{
+  "guns": {
+    "M4": {
+      "horizontal_sens_1x": 0.0,
+      "vertical_sens_1x": 0,
+      "vertical_sens_2_5x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "M249": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SR-25": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "suppressor",
+      "grip": "vertical_grip"
+    },
+    "5.7 USG": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "ITA12S": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": "suppressor",
+      "grip": null
+    },
+    "L85A2": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "M590A1": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "P226 Mk 25": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SMG-11": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "1x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "AR33": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "R4-C": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "G36C": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "M45 MEUSOC": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "556XI": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "M1014": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "F2": {
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "417": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "suppressor",
+      "grip": "vertical_grip"
+    },
+    "SG-CQB": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "P9": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "LFP586": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Extendable Shield": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "OTs-03": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "PMM": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "GSh-18": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "AK-12": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "6P41": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Ballistic Shield": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "G52-Tactical Shield": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "P12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "552 Commando": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "AUG A2": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "G8A1": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "C8-SFW": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "CAMRS": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "suppressor",
+      "grip": "vertical_grip"
+    },
+    "Mk1 9mm": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "GONNE-6": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Mk17 CQB": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "D-50": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "PARA-308": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "PRB92": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Type-89": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Supernova": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "PMR90A2": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "P229": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Bearing 9": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "1x",
+      "barrel": "flash_hider",
+      "grip": null
+    },
+    "C7E": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "PDW9": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "ITA12L": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "USP40": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "T-95 LSW": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SIX12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "Q-929": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Reaper MK2": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": null,
+      "barrel": "flash_hider",
+      "grip": null
+    },
+    "M762": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "LMG-E": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "RG15": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Mk 14 EBR": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "suppressor",
+      "grip": "vertical_grip"
+    },
+    "BOSG.12.2": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": null,
+      "grip": null
+    },
+    "C75 Auto": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": null,
+      "barrel": "suppressor",
+      "grip": null
+    },
+    "SMG-12": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": "vertical_grip"
+    },
+    "V308": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Spear .308": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SASG-12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": "suppressor",
+      "grip": null
+    },
+    "AR-15.50": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "suppressor",
+      "grip": "vertical_grip"
+    },
+    "1911 TACOPS": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "AK-74M": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "ARX200": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    ".44 MAG": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "F90": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "M249 SAW": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Super Shorty": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "SDP 9mm": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "FMG-9": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SIX12 SD": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "CSRX 300": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SPSMG9": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "1x",
+      "barrel": "flash_hider",
+      "grip": null
+    },
+    "SC3000K": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "MP7": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "POF-9": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Bailiff 410": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    ".44 Vendetta": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "TACIT .45": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Commando 9": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "M870": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "TCSG12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": null,
+      "grip": null
+    },
+    "MP5K": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "UMP45": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "MP5": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "P90": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "9x19VSN": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "DP27": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "416-C Carbine": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "9mm C1": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Super 90": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "MPX": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SPAS-12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "M12": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "SPAS-15": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "Luison": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "MP5SD": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Vector .45 ACP": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "T-5 SMG": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Scorpion EVO 3": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "FO-12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "1x",
+      "barrel": null,
+      "grip": null
+    },
+    "K1A": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "ALDA 5.56": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "ACS12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": null,
+      "grip": null
+    },
+    "MX4 Storm": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Keratos .357": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "CCE Shield": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "P-10C": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "AUG A3": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "P10 RONI": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "UZK50Gi": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "PCX-33": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Scorpion EVO 3 A1": {
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "XK23": {
+      "vertical_sens_1x": 0.0,
+      "vertical_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    },
+    "Glaive-12": {
+      "vertical_sens_2_5x": 0,
+      "vertical_sens_1x": 0.0,
+      "horizontal_sens_2_5x": 0,
+      "horizontal_sens_1x": 0.0,
+      "scope": "2.5x",
+      "barrel": "flash_hider",
+      "grip": "vertical_grip"
+    }
+  },
+  "operators": {
+    "Striker": {
+      "primary_guns": [
+        "M4",
+        "M249",
+        "SR-25"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "ITA12S"
+      ],
+      "weapon_profiles": {
+        "M4": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": -0.5,
+              "vertical_sens_1x": 2.3
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": -0.6,
+              "vertical_sens_2_5x": 6.95,
+              "horizontal_sens_1x": -0.24,
+              "vertical_sens_1x": 2.7800000000000002
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": -0.7,
+              "vertical_sens_2_5x": 5.7,
+              "horizontal_sens_1x": -0.27999999999999997,
+              "vertical_sens_1x": 2.2800000000000002
+            },
+            "2.5x|extended_barrel|vertical_grip": {
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.8,
+              "vertical_sens_2_5x": 3.1
+            },
+            "2.5x|muzzle_brake|vertical_grip": {
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.8,
+              "vertical_sens_2_5x": 0.0
+            },
+            "2.5x|suppressor|vertical_grip": {
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.8,
+              "vertical_sens_2_5x": 0.0
+            }
+          }
+        },
+        "M249": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SR-25": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "ITA12S": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        }
+      },
+      "last_selected_weapon": "M4"
+    },
+    "Sledge": {
+      "primary_guns": [
+        "L85A2",
+        "M590A1"
+      ],
+      "secondary_guns": [
+        "P226 Mk 25",
+        "Reaper MK2"
+      ],
+      "weapon_profiles": {
+        "L85A2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M590A1": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P226 Mk 25": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Reaper MK2": {
+          "scope": null,
+          "barrel": "flash_hider",
+          "grip": null
+        }
+      },
+      "last_selected_weapon": "L85A2"
+    },
+    "Thatcher": {
+      "primary_guns": [
+        "L85A2",
+        "PMR90A2"
+      ],
+      "secondary_guns": [
+        "P226 Mk 25",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "L85A2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PMR90A2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "P226 Mk 25": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      },
+      "last_selected_weapon": "L85A2"
+    },
+    "Ash": {
+      "primary_guns": [
+        "R4-C",
+        "G36C"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "M45 MEUSOC"
+      ],
+      "weapon_profiles": {
+        "R4-C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "G36C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "M45 MEUSOC": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      },
+      "last_selected_weapon": "R4-C"
+    },
+    "Thermite": {
+      "primary_guns": [
+        "556XI",
+        "M1014"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "M45 MEUSOC",
+        "ITA12S"
+      ],
+      "weapon_profiles": {
+        "556XI": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M1014": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "M45 MEUSOC": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "ITA12S": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        }
+      }
+    },
+    "Twitch": {
+      "primary_guns": [
+        "F2",
+        "417",
+        "SG-CQB"
+      ],
+      "secondary_guns": [
+        "P9",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "F2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "417": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "SG-CQB": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Montagne": {
+      "primary_guns": [
+        "Extendable Shield"
+      ],
+      "secondary_guns": [
+        "P9",
+        "LFP586"
+      ],
+      "weapon_profiles": {
+        "Extendable Shield": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "LFP586": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Glaz": {
+      "primary_guns": [
+        "OTs-03"
+      ],
+      "secondary_guns": [
+        "PMM",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "OTs-03": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PMM": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Fuze": {
+      "primary_guns": [
+        "AK-12",
+        "6P41",
+        "Ballistic Shield"
+      ],
+      "secondary_guns": [
+        "PMM",
+        "GSh-18"
+      ],
+      "weapon_profiles": {
+        "AK-12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "6P41": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "Ballistic Shield": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PMM": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GSh-18": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Blitz": {
+      "primary_guns": [
+        "G52-Tactical Shield"
+      ],
+      "secondary_guns": [
+        "P12"
+      ],
+      "weapon_profiles": {
+        "G52-Tactical Shield": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "P12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "IQ": {
+      "primary_guns": [
+        "AUG A2",
+        "552 Commando",
+        "G8A1"
+      ],
+      "secondary_guns": [
+        "P12",
+        "P9"
+      ],
+      "weapon_profiles": {
+        "AUG A2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "552 Commando": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "G8A1": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "P12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Buck": {
+      "primary_guns": [
+        "C8-SFW",
+        "CAMRS"
+      ],
+      "secondary_guns": [
+        "Mk1 9mm",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "C8-SFW": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "CAMRS": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "Mk1 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Blackbeard": {
+      "primary_guns": [
+        "Mk17 CQB",
+        "SR-25"
+      ],
+      "secondary_guns": [
+        "D-50"
+      ],
+      "weapon_profiles": {
+        "Mk17 CQB": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SR-25": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "D-50": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Capitão": {
+      "primary_guns": [
+        "PARA-308",
+        "M249"
+      ],
+      "secondary_guns": [
+        "PRB92",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "PARA-308": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M249": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PRB92": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      },
+      "last_selected_weapon": "PARA-308"
+    },
+    "Hibana": {
+      "primary_guns": [
+        "Type-89",
+        "Supernova"
+      ],
+      "secondary_guns": [
+        "Bearing 9",
+        "P229"
+      ],
+      "weapon_profiles": {
+        "Type-89": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "Supernova": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Bearing 9": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": null
+        },
+        "P229": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Jackal": {
+      "primary_guns": [
+        "C7E",
+        "PDW9",
+        "ITA12L"
+      ],
+      "secondary_guns": [
+        "USP40",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "C7E": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PDW9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "ITA12L": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "USP40": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Ying": {
+      "primary_guns": [
+        "T-95 LSW",
+        "SIX12"
+      ],
+      "secondary_guns": [
+        "C75 Auto",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "T-95 LSW": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SIX12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Zofia": {
+      "primary_guns": [
+        "M762",
+        "LMG-E"
+      ],
+      "secondary_guns": [
+        "RG15"
+      ],
+      "weapon_profiles": {
+        "M762": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "LMG-E": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "RG15": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Dokkaebi": {
+      "primary_guns": [
+        "Mk 14 EBR",
+        "BOSG.12.2",
+        "XK23"
+      ],
+      "secondary_guns": [
+        "C75 Auto",
+        "SMG-12"
+      ],
+      "weapon_profiles": {
+        "Mk 14 EBR": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "BOSG.12.2": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "XK23": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "SMG-12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Lion": {
+      "primary_guns": [
+        "V308",
+        "417",
+        "SG-CQB"
+      ],
+      "secondary_guns": [
+        "P9",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "V308": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "417": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "SG-CQB": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Finka": {
+      "primary_guns": [
+        "6P41",
+        "Spear .308",
+        "SASG-12"
+      ],
+      "secondary_guns": [
+        "PMM",
+        "GSh-18"
+      ],
+      "weapon_profiles": {
+        "Spear .308": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "6P41": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SASG-12": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "PMM": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GSh-18": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Maverick": {
+      "primary_guns": [
+        "M4",
+        "AR-15.50"
+      ],
+      "secondary_guns": [
+        "1911 TACOPS",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "M4": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 2,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.8
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 2,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.8
+            }
+          }
+        },
+        "AR-15.50": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "1911 TACOPS": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Nomad": {
+      "primary_guns": [
+        "AK-74M",
+        "ARX200"
+      ],
+      "secondary_guns": [
+        "PRB92",
+        ".44 MAG SEMI-AUTO"
+      ],
+      "weapon_profiles": {
+        "AK-74M": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "ARX200": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PRB92": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        ".44 MAG SEMI-AUTO": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        }
+      }
+    },
+    "Gridlock": {
+      "primary_guns": [
+        "F90",
+        "M249"
+      ],
+      "secondary_guns": [
+        "Super Shorty",
+        "SDP 9mm"
+      ],
+      "weapon_profiles": {
+        "F90": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M249": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "SDP 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "NØKK": {
+      "primary_guns": [
+        "FMG-9",
+        "SIX12 SD"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "D-50"
+      ],
+      "weapon_profiles": {
+        "FMG-9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SIX12 SD": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "D-50": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Amaru": {
+      "primary_guns": [
+        "G8A1",
+        "Supernova"
+      ],
+      "secondary_guns": [
+        "GONNE-6",
+        "SMG-11"
+      ],
+      "weapon_profiles": {
+        "G8A1": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "Supernova": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "SMG-11": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        }
+      },
+      "last_selected_weapon": "G8A1"
+    },
+    "Kali": {
+      "primary_guns": [
+        "CSRX 300"
+      ],
+      "secondary_guns": [
+        "SPSMG9",
+        "C75 Auto"
+      ],
+      "weapon_profiles": {
+        "CSRX 300": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SPSMG9": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": null
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        }
+      }
+    },
+    "Iana": {
+      "primary_guns": [
+        "ARX200",
+        "G36C"
+      ],
+      "secondary_guns": [
+        "Mk1 9mm",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "ARX200": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "G36C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "Mk1 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Ace": {
+      "primary_guns": [
+        "AK-12",
+        "M1014"
+      ],
+      "secondary_guns": [
+        "P9",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "AK-12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M1014": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      },
+      "last_selected_weapon": "AK-12"
+    },
+    "Zero": {
+      "primary_guns": [
+        "SC3000K",
+        "MP7"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "SC3000K": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "MP7": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Flores": {
+      "primary_guns": [
+        "AR33",
+        "SR-25"
+      ],
+      "secondary_guns": [
+        "GSh-18"
+      ],
+      "weapon_profiles": {
+        "AR33": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SR-25": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "GSh-18": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Osa": {
+      "primary_guns": [
+        "556XI",
+        "PDW9"
+      ],
+      "secondary_guns": [
+        "PMM"
+      ],
+      "weapon_profiles": {
+        "556XI": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PDW9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PMM": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Sens": {
+      "primary_guns": [
+        "POF-9",
+        "XK23"
+      ],
+      "secondary_guns": [
+        "SDP 9mm",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "POF-9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "XK23": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SDP 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Grim": {
+      "primary_guns": [
+        "552 Commando",
+        "SG-CQB"
+      ],
+      "secondary_guns": [
+        "Bailiff 410",
+        "P229"
+      ],
+      "weapon_profiles": {
+        "552 Commando": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "SG-CQB": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "P229": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Brava": {
+      "primary_guns": [
+        "PARA-308",
+        "CAMRS"
+      ],
+      "secondary_guns": [
+        "Super Shorty",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "PARA-308": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "CAMRS": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Ram": {
+      "primary_guns": [
+        "R4-C",
+        "LMG-E"
+      ],
+      "secondary_guns": [
+        "ITA12S",
+        "Mk1 9mm",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "R4-C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "LMG-E": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "ITA12S": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "Mk1 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Deimos": {
+      "primary_guns": [
+        "AK-74M",
+        "M590A1"
+      ],
+      "secondary_guns": [
+        ".44 Vendetta"
+      ],
+      "weapon_profiles": {
+        "AK-74M": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M590A1": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        ".44 Vendetta": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Rauora": {
+      "primary_guns": [
+        "417",
+        "M249",
+        "XK23"
+      ],
+      "secondary_guns": [
+        "Reaper MK2",
+        "GSh-18"
+      ],
+      "weapon_profiles": {
+        "417": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "M249": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "XK23": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "Reaper MK2": {
+          "scope": null,
+          "barrel": "flash_hider",
+          "grip": null
+        },
+        "GSh-18": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Solid Snake": {
+      "primary_guns": [
+        "F2",
+        "PMR90A2"
+      ],
+      "secondary_guns": [
+        "TACIT .45"
+      ],
+      "weapon_profiles": {
+        "F2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "PMR90A2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "TACIT .45": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Sentry": {
+      "primary_guns": [
+        "Commando 9",
+        "M870",
+        "TCSG12"
+      ],
+      "secondary_guns": [
+        "C75 Auto",
+        "Super Shorty"
+      ],
+      "weapon_profiles": {
+        "Commando 9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M870": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "TCSG12": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        }
+      }
+    },
+    "Smoke": {
+      "primary_guns": [
+        "FMG-9",
+        "M590A1"
+      ],
+      "secondary_guns": [
+        "SMG-11",
+        "P226 Mk 25"
+      ],
+      "weapon_profiles": {
+        "FMG-9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M590A1": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "SMG-11": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P226 Mk 25": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Mute": {
+      "primary_guns": [
+        "MP5K",
+        "M590A1"
+      ],
+      "secondary_guns": [
+        "SMG-11",
+        "P226 Mk 25"
+      ],
+      "weapon_profiles": {
+        "MP5K": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M590A1": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "SMG-11": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P226 Mk 25": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Castle": {
+      "primary_guns": [
+        "UMP45",
+        "M1014"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "Super Shorty",
+        "M45 MEUSOC"
+      ],
+      "weapon_profiles": {
+        "UMP45": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M1014": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "M45 MEUSOC": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Pulse": {
+      "primary_guns": [
+        "UMP45",
+        "M1014"
+      ],
+      "secondary_guns": [
+        "5.7 USG",
+        "M45 MEUSOC"
+      ],
+      "weapon_profiles": {
+        "UMP45": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M1014": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "M45 MEUSOC": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Doc": {
+      "primary_guns": [
+        "MP5",
+        "P90",
+        "SG-CQB"
+      ],
+      "secondary_guns": [
+        "P9",
+        "LFP586",
+        "Bailiff 410"
+      ],
+      "weapon_profiles": {
+        "MP5": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P90": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SG-CQB": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "LFP586": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Rook": {
+      "primary_guns": [
+        "MP5",
+        "P90",
+        "SG-CQB"
+      ],
+      "secondary_guns": [
+        "P9",
+        "LFP586"
+      ],
+      "weapon_profiles": {
+        "MP5": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P90": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SG-CQB": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "LFP586": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Kapkan": {
+      "primary_guns": [
+        "9x19VSN",
+        "SASG-12"
+      ],
+      "secondary_guns": [
+        "PMM",
+        "GSh-18"
+      ],
+      "weapon_profiles": {
+        "9x19VSN": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SASG-12": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "PMM": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GSh-18": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Tachanka": {
+      "primary_guns": [
+        "9x19VSN",
+        "DP27"
+      ],
+      "secondary_guns": [
+        "PMM",
+        "GSh-18"
+      ],
+      "weapon_profiles": {
+        "9x19VSN": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "DP27": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "PMM": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GSh-18": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Jäger": {
+      "primary_guns": [
+        "416-C Carbine",
+        "M870"
+      ],
+      "secondary_guns": [
+        "P12",
+        "P9"
+      ],
+      "weapon_profiles": {
+        "416-C Carbine": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M870": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "P9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Bandit": {
+      "primary_guns": [
+        "MP7",
+        "M870"
+      ],
+      "secondary_guns": [
+        "P12",
+        "5.7 USG"
+      ],
+      "weapon_profiles": {
+        "MP7": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M870": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Frost": {
+      "primary_guns": [
+        "9mm C1",
+        "Super 90"
+      ],
+      "secondary_guns": [
+        "Mk1 9mm",
+        "ITA12S"
+      ],
+      "weapon_profiles": {
+        "9mm C1": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "Super 90": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Mk1 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "ITA12S": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        }
+      }
+    },
+    "Valkyrie": {
+      "primary_guns": [
+        "MPX",
+        "SPAS-12"
+      ],
+      "secondary_guns": [
+        "D-50"
+      ],
+      "weapon_profiles": {
+        "MPX": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SPAS-12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "D-50": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Caveira": {
+      "primary_guns": [
+        "M12",
+        "SPAS-15"
+      ],
+      "secondary_guns": [
+        "Luison"
+      ],
+      "weapon_profiles": {
+        "M12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SPAS-15": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Luison": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Echo": {
+      "primary_guns": [
+        "MP5SD",
+        "Supernova"
+      ],
+      "secondary_guns": [
+        "P229",
+        "Bearing 9"
+      ],
+      "weapon_profiles": {
+        "MP5SD": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "Supernova": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "P229": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Bearing 9": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": null
+        }
+      }
+    },
+    "Mira": {
+      "primary_guns": [
+        "Vector .45 ACP",
+        "ITA12L"
+      ],
+      "secondary_guns": [
+        "USP40",
+        "GONNE-6"
+      ],
+      "weapon_profiles": {
+        "Vector .45 ACP": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "ITA12L": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "USP40": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "GONNE-6": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Lesion": {
+      "primary_guns": [
+        "T-5 SMG",
+        "SIX12 SD"
+      ],
+      "secondary_guns": [
+        "Q-929",
+        "Super Shorty"
+      ],
+      "weapon_profiles": {
+        "T-5 SMG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SIX12 SD": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Q-929": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        }
+      }
+    },
+    "Ela": {
+      "primary_guns": [
+        "Scorpion EVO 3",
+        "FO-12"
+      ],
+      "secondary_guns": [
+        "RG15"
+      ],
+      "weapon_profiles": {
+        "Scorpion EVO 3": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "FO-12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "RG15": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Vigil": {
+      "primary_guns": [
+        "K1A",
+        "BOSG.12.2"
+      ],
+      "secondary_guns": [
+        "C75 Auto",
+        "SMG-12"
+      ],
+      "weapon_profiles": {
+        "K1A": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "BOSG.12.2": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "SMG-12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Maestro": {
+      "primary_guns": [
+        "ALDA 5.56",
+        "ACS12"
+      ],
+      "secondary_guns": [
+        "Bailiff 410",
+        "Keratos .357"
+      ],
+      "weapon_profiles": {
+        "ALDA 5.56": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "ACS12": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Keratos .357": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Alibi": {
+      "primary_guns": [
+        "MX4 Storm",
+        "ACS12"
+      ],
+      "secondary_guns": [
+        "Keratos .357",
+        "Bailiff 410"
+      ],
+      "weapon_profiles": {
+        "MX4 Storm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "ACS12": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "Keratos .357": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Clash": {
+      "primary_guns": [
+        "CCE Shield"
+      ],
+      "secondary_guns": [
+        "SPSMG9",
+        "P-10C"
+      ],
+      "weapon_profiles": {
+        "CCE Shield": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SPSMG9": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": null
+        },
+        "P-10C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Kaid": {
+      "primary_guns": [
+        "AUG A3",
+        "TCSG12"
+      ],
+      "secondary_guns": [
+        ".44 MAG",
+        "LFP586"
+      ],
+      "weapon_profiles": {
+        "AUG A3": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "TCSG12": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        ".44 MAG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "LFP586": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Mozzie": {
+      "primary_guns": [
+        "Commando 9",
+        "P10 RONI"
+      ],
+      "secondary_guns": [
+        "SDP 9mm",
+        "Super Shorty"
+      ],
+      "weapon_profiles": {
+        "Commando 9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P10 RONI": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SDP 9mm": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        }
+      }
+    },
+    "Warden": {
+      "primary_guns": [
+        "MPX",
+        "M590A1"
+      ],
+      "secondary_guns": [
+        "SMG-12",
+        "P-10C"
+      ],
+      "weapon_profiles": {
+        "MPX": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M590A1": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "SMG-12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": "vertical_grip"
+        },
+        "P-10C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Goyo": {
+      "primary_guns": [
+        "Vector .45 ACP",
+        "TCSG12"
+      ],
+      "secondary_guns": [
+        "P229",
+        "Bailiff 410"
+      ],
+      "weapon_profiles": {
+        "Vector .45 ACP": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "TCSG12": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "P229": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Wamai": {
+      "primary_guns": [
+        "AUG A2",
+        "MP5K",
+        "MP5"
+      ],
+      "secondary_guns": [
+        "P12",
+        "Keratos .357",
+        "Super Shorty"
+      ],
+      "weapon_profiles": {
+        "AUG A2": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "MP5K": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "MP5": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Keratos .357": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        }
+      }
+    },
+    "Oryx": {
+      "primary_guns": [
+        "T-5 SMG",
+        "SPAS-12"
+      ],
+      "secondary_guns": [
+        "Bailiff 410",
+        "USP40"
+      ],
+      "weapon_profiles": {
+        "T-5 SMG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SPAS-12": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "USP40": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Melusi": {
+      "primary_guns": [
+        "MP5",
+        "Super 90"
+      ],
+      "secondary_guns": [
+        "RG15",
+        "Super Shorty"
+      ],
+      "weapon_profiles": {
+        "MP5": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "Super 90": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "RG15": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        }
+      }
+    },
+    "Aruni": {
+      "primary_guns": [
+        "P10 RONI",
+        "Mk 14 EBR"
+      ],
+      "secondary_guns": [
+        "PRB92",
+        "Super Shorty"
+      ],
+      "weapon_profiles": {
+        "P10 RONI": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "Mk 14 EBR": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "PRB92": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Super Shorty": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        }
+      }
+    },
+    "Thunderbird": {
+      "primary_guns": [
+        "Spear .308",
+        "SPAS-15"
+      ],
+      "secondary_guns": [
+        "Bearing 9",
+        "Q-929",
+        "ITA12S"
+      ],
+      "weapon_profiles": {
+        "Spear .308": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SPAS-15": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "Bearing 9": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": null
+        },
+        "Q-929": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "ITA12S": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        }
+      }
+    },
+    "Thorn": {
+      "primary_guns": [
+        "UZK50Gi",
+        "M870"
+      ],
+      "secondary_guns": [
+        "C75 Auto",
+        "1911 TACOPS"
+      ],
+      "weapon_profiles": {
+        "UZK50Gi": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "M870": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "1911 TACOPS": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Azami": {
+      "primary_guns": [
+        "9x19VSN",
+        "ACS12"
+      ],
+      "secondary_guns": [
+        "D-50",
+        "Keratos .357"
+      ],
+      "weapon_profiles": {
+        "9x19VSN": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "ACS12": {
+          "scope": "2.5x",
+          "barrel": null,
+          "grip": null
+        },
+        "D-50": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "Keratos .357": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Solis": {
+      "primary_guns": [
+        "P90",
+        "ITA12L"
+      ],
+      "secondary_guns": [
+        "SMG-11",
+        "P-10C"
+      ],
+      "weapon_profiles": {
+        "P90": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "ITA12L": {
+          "scope": "1x",
+          "barrel": null,
+          "grip": null
+        },
+        "SMG-11": {
+          "scope": "1x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "P-10C": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Fenrir": {
+      "primary_guns": [
+        "MP7",
+        "SASG-12"
+      ],
+      "secondary_guns": [
+        "Bailiff 410",
+        "5.7 USG"
+      ],
+      "weapon_profiles": {
+        "MP7": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "SASG-12": {
+          "scope": "1x",
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "Bailiff 410": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "5.7 USG": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Tubarão": {
+      "primary_guns": [
+        "MPX",
+        "AR-15.50"
+      ],
+      "secondary_guns": [
+        "P226 Mk 25"
+      ],
+      "weapon_profiles": {
+        "MPX": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "AR-15.50": {
+          "scope": "2.5x",
+          "barrel": "suppressor",
+          "grip": "vertical_grip"
+        },
+        "P226 Mk 25": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Skopós": {
+      "primary_guns": [
+        "PCX-33",
+        "M12"
+      ],
+      "secondary_guns": [
+        "C75 Auto",
+        "P229"
+      ],
+      "weapon_profiles": {
+        "PCX-33": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "M12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "2.5x|compensator|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            },
+            "2.5x|flash_hider|vertical_grip": {
+              "horizontal_sens_2_5x": 0,
+              "vertical_sens_2_5x": 0,
+              "horizontal_sens_1x": 0.0,
+              "vertical_sens_1x": 0.0
+            }
+          }
+        },
+        "C75 Auto": {
+          "scope": null,
+          "barrel": "suppressor",
+          "grip": null
+        },
+        "P229": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    },
+    "Denari": {
+      "primary_guns": [
+        "Scorpion EVO 3",
+        "FMG-9"
+      ],
+      "secondary_guns": [
+        "Glaive-12",
+        "P226 Mk 25"
+      ],
+      "weapon_profiles": {
+        "Scorpion EVO 3": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "FMG-9": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip",
+          "recoil_profiles": {
+            "1x|compensator|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            },
+            "1x|flash_hider|vertical_grip": {
+              "horizontal_sens_1x": 0,
+              "vertical_sens_1x": 0
+            }
+          }
+        },
+        "Glaive-12": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        },
+        "P226 Mk 25": {
+          "scope": "2.5x",
+          "barrel": "flash_hider",
+          "grip": "vertical_grip"
+        }
+      }
+    }
+  }
+}
