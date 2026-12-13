@@ -1,46 +1,58 @@
-# Computer Vision AI — YOLO11n
+# Computer Vision AI — YOLO26n
 
-An experimental computer-vision AI project built using **Ultralytics YOLO11n**. This project provides a basic object-detection platform that can be used as a starting point for further computer-vision development.
+An experimental computer-vision project built using **Ultralytics YOLO26n**. The project provides a basic object-detection foundation for analysing visual input and experimenting with real-time computer vision.
 
-> **Note:** This is an early-stage implementation. Detection accuracy and performance are limited, and the system should be treated as a foundation for experimentation rather than a production-ready solution.
+> [!WARNING]
+> **Current compatibility limitation:** Cursor movement is no longer functional in the patched version. Following a Rainbow Six Siege anti-cheat update, Ubisoft's anti-cheat blocks the Windows API mouse requests used by the project.
+>
+> The detection component can be explored independently, but the original cursor-control functionality should not be considered operational.
 
 ## Overview
 
-This project uses the YOLO11n object-detection model to analyse visual input and identify objects within a scene.
+This project explores the integration of computer vision into a real-time application using the YOLO26n object-detection model.
 
-The goal is to provide a simple starting point for integrating computer vision into other applications, experimenting with object detection, and developing more advanced AI-powered systems.
+The system analyses visual input and attempts to identify objects within a scene. It serves as an experimental foundation for further development, rather than a finished or production-ready computer-vision solution.
+
+The primary focus is providing a starting platform for object detection and exploring the performance considerations involved in running AI inference alongside another application.
 
 ## Model
 
-**YOLO11n (Ultralytics)**
+**YOLO26n — Ultralytics**
 
-YOLO11n is the lightweight variant of the YOLO11 model family. Its relatively small size makes it a useful starting point for real-time computer-vision experiments.
+YOLO26n is the model used for object detection.
 
-However, running object detection introduces additional computational overhead.
+The implementation uses a lightweight model configuration as a starting point for experimentation. However, model inference introduces additional processing overhead, which can affect the performance of the application being monitored.
 
-## Current Limitations
+## Current Features
 
-There are several limitations to be aware of:
+- YOLO26n-based object detection.
+- Visual input analysis.
+- Experimental real-time detection pipeline.
+- Foundation for further computer-vision development.
 
-- **Performance impact:** Running the model can noticeably reduce FPS, particularly on hardware with limited processing resources.
-- **Detection accuracy:** Objects may be missed, incorrectly identified, or inconsistently detected.
-- **Processing overhead:** Computer-vision inference requires additional CPU/GPU resources alongside the application being monitored.
-- **Experimental implementation:** The current implementation is basic and has not been optimised for reliability or performance.
+## Known Limitations
+
+The current implementation has several limitations:
+
+- **Detection accuracy:** Objects can be missed, incorrectly classified or inconsistently detected.
+- **FPS impact:** Running inference can noticeably reduce application performance.
+- **Processing overhead:** Detection requires additional CPU/GPU resources.
+- **Cursor movement:** No longer functional following the Rainbow Six Siege anti-cheat update.
+- **Experimental implementation:** The detection pipeline has not been fully optimised for reliability, accuracy or performance.
 
 Detection results should not be treated as consistently accurate.
 
-## Intended Use
+## Development Opportunities
 
-This project is intended to act as a base platform for further development.
-
-Potential areas of improvement include:
+Potential areas for future development include:
 
 - Improving object-detection accuracy.
-- Optimising inference performance to reduce FPS impact.
-- Experimenting with different YOLO model variants.
+- Reducing inference latency and FPS impact.
+- Experimenting with alternative YOLO model configurations.
 - Improving detection consistency.
 - Adding configurable detection settings.
-- Exploring additional computer-vision capabilities.
+- Improving visualisation of detection results.
+- Measuring performance across different hardware configurations.
 
 ## Getting Started
 
@@ -51,21 +63,22 @@ git clone <repository-url>
 cd <repository-folder>
 ```
 
-Install the project's dependencies:
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application using the appropriate entry-point script.
+Run the application using its configured entry-point script.
 
-*Note: The exact installation and execution requirements depend on the current project configuration.*
+**Note:** The exact installation requirements and execution command depend on the repository's current configuration.
 
 ## Disclaimer
 
-This project is an experimental computer-vision implementation using YOLO11n. It is provided as a starting point for development and experimentation.
+This project is an experimental computer-vision implementation using YOLO26n.
 
-It is not intended to be a highly accurate or performance-optimised detection system in its current state.
+It is provided as a foundation for learning, experimentation and further development. It is not a production-ready detection system, and its current detection accuracy and performance are limited.
 
-**Contributions, modifications and further experimentation are encouraged.**
-**PATCHED NO LONGER MOVES CURSOR DUE TO UBISOFT R6 ANITCHEAT UPDATE BLOCKING WINDOWS API MOUSE REQUESTS**
+Cursor movement functionality is not operational in the patched version due to the Rainbow Six Siege anti-cheat update.
+
+**Contributions, modifications and further experimentation are welcome.**
